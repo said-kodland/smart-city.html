@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart City - Explicación completa</title>
+  <style>
+    /* 🎨 Fondo animado con degradado en movimiento */
+    @keyframes moverFondo {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      color: #222;
+      background: linear-gradient(-45deg, #007bff, #00c2a8, #f7b500, #ff006e);
+      background-size: 400% 400%;
+      animation: moverFondo 15s ease infinite;
+    }
+
+    /* 🌟 Cabecera */
+    header {
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1em;
+    }
+
+    /* 📄 Contenedor principal */
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(6px);
+    }
+
+    h2 {
+      color: #0066ff;
+      border-bottom: 2px solid #00c2a8;
+      padding-bottom: 5px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    /* ✅ Listas */
+    ul {
+      list-style-type: "✔ ";
+      padding-left: 20px;
+    }
+
+    /* 📊 Tabla */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #0066ff;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background: #f3f3f3;
+    }
+
+    /* ⚙️ Pie de página */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      font-size: 0.9em;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* 🌈 Botón para cambiar fondo */
+    .btn {
+      display: inline-block;
+      background: #0066ff;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .btn:hover {
+      background: #00c2a8;
+      transform: scale(1.05);
+    }
+
+    .center {
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>¿Qué es una Smart City?</h1>
+    <p>Explicación, ejemplos, ventajas y desventajas</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Definición</h2>
+      <p>
+        Una <strong>Smart City</strong> o <em>Ciudad Inteligente</em> es una ciudad que utiliza
+        la tecnología, los datos y la innovación para mejorar la calidad de vida de sus habitantes,
+        optimizar los servicios públicos y fomentar la sostenibilidad ambiental.
+      </p>
+    </section>
+
+    <section>
+      <h2>Características principales</h2>
+      <ul>
+        <li>Transporte inteligente y sostenible</li>
+        <li>Energía eficiente y uso de energías renovables</li>
+        <li>Gestión del agua y residuos mediante sensores</li>
+        <li>Gobierno digital y participación ciudadana</li>
+        <li>Conectividad e Internet de las cosas (IoT)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ejemplos de Smart Cities</h2>
+      <ul>
+        <li><strong>Singapur:</strong> uso de sensores y transporte integrado.</li>
+        <li><strong>Barcelona:</strong> alumbrado y contenedores inteligentes.</li>
+        <li><strong>Seúl:</strong> participación ciudadana digital.</li>
+        <li><strong>Dubái:</strong> servicios públicos digitalizados y blockchain.</li>
+        <li><strong>Copenhague:</strong> busca ser carbono neutral para 2030.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ventajas y Desventajas</h2>
+      <table>
+        <tr>
+          <th>Aspecto</th>
+          <th>Ventajas</th>
+          <th>Desventajas</th>
+        </tr>
+        <tr>
+          <td>Tecnología</td>
+          <td>Mayor eficiencia y control de servicios</td>
+          <td>Dependencia tecnológica y posibles fallos</td>
+        </tr>
+        <tr>
+          <td>Sociedad</td>
+          <td>Mejor calidad de vida y seguridad</td>
+          <td>Brecha digital y exclusión social</td>
+        </tr>
+        <tr>
+          <td>Economía</td>
+          <td>Fomento de innovación y empleo</td>
+          <td>Altos costos de implementación</td>
+        </tr>
+        <tr>
+          <td>Privacidad</td>
+          <td>Mayor transparencia en datos</td>
+          <td>Riesgos de vigilancia y pérdida de privacidad</td>
+        </tr>
+      </table>
+    </section>
+
+    <div class="center">
+      <button class="btn" onclick="cambiarFondo()">Cambiar colores del fondo</button>
+    </div>
+  </main>
+
+  <footer>
+    Página informativa sobre Smart Cities — creada con HTML, CSS y animaciones.
+  </footer>
+
+  <script>
+    // 🎨 Permite cambiar los colores del fondo al hacer clic en el botón
+    const colores = [
+      "linear-gradient(-45deg, #007bff, #00c2a8, #f7b500, #ff006e)",
+      "linear-gradient(-45deg, #6a11cb, #2575fc, #00c6ff, #0072ff)",
+      "linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb)",
+      "linear-gradient(-45deg, #ff6a00, #ee0979, #7f00ff, #e100ff)"
+    ];
+
+    let indice = 0;
+    function cambiarFondo() {
+      indice = (indice + 1) % colores.length;
+      document.body.style.background = colores[indice];
+      document.body.style.backgroundSize = "400% 400%";
+      document.body.style.animation = "moverFondo 15s ease infinite";
+    }
+  </script>
+
+</body>
+</html>
